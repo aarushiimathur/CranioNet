@@ -66,12 +66,12 @@ Raw 3D Skull Mesh (.stl / .ply)
   1. **Linear Euclidean Distances:** For any two landmarks $\mathbf{p}_a = (x_a, y_a, z_a)$ and $\mathbf{p}_b = (x_b, y_b, z_b)$:
      $$d(\mathbf{p}_a, \mathbf{p}_b) = \sqrt{(x_a - x_b)^2 + (y_a - y_b)^2 + (z_a - z_b)^2}$$
      Key linear measurements include:
-     - **Nasal Width:** $d(\text{al\_l}, \text{al\_r})$
-     - **Facial (Bizygomatic) Width:** $d(\text{zy\_l}, \text{zy\_r})$
-     - **Upper Face Height:** $d(\text{n}, \text{ns})$ (or $d(\text{n}, \text{pr})$)
-     - **Lower Face Height:** $d(\text{ns}, \text{gn})$ (or $d(\text{pr}, \text{gn})$)
-     - **Mandibular (Bigonial) Width:** $d(\text{go\_l}, \text{go\_r})$
-     - **Chin Height:** $d(\text{pr}, \text{me})$ / $d(\text{gn}, \text{me})$
+     - **Nasal Width**
+     - **Facial (Bizygomatic) Width**
+     - **Upper Face Height**
+     - **Lower Face Height**
+     - **Mandibular (Bigonial) Width**
+     - **Chin Height:**
   2. **Scale-Normalized Ratios:** Dimensionless indices divide regional dimensions by reference facial dimensions so large and small skulls are compared fairly:
      $$\text{Face Height Ratio} = \frac{\text{Upper Face Height}}{\text{Lower Face Height}}$$
      $$\text{Nose-Face Ratio} = \frac{\text{Nose Width}}{\text{Facial Width}}$$

@@ -1,0 +1,46 @@
+# ─────────────────────────────────────────────────────────────
+# Cranial Twin — backend/requirements.txt
+# Install with: pip install -r requirements.txt
+#
+# NOTE: open3d, trimesh, numpy, scipy, scikit-learn are already
+# in your conda environment (environment.yml). Listed here so
+# a fresh install also works without conda.
+# ─────────────────────────────────────────────────────────────
+
+# ── Already in environment.yml (pin to same versions) ────────
+open3d==0.19.0
+trimesh[easy]==4.11.2
+numpy==1.26.4
+scipy==1.15.3
+scikit-learn==1.7.2
+
+# ── Web framework ─────────────────────────────────────────────
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9      # file uploads
+aiofiles==23.2.1             # async file saving
+
+# ── Database ──────────────────────────────────────────────────
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0              # async PostgreSQL driver
+psycopg2-binary==2.9.9       # sync driver (for Alembic)
+alembic==1.13.3
+
+# ── Config ────────────────────────────────────────────────────
+python-dotenv==1.0.1
+pydantic==2.9.2
+
+# ── ML ────────────────────────────────────────────────────────
+joblib==1.5.3                # model pkl save/load
+pandas==2.3.3
+
+# ── PyTorch (Prisha — PointNet) ───────────────────────────────
+# Install separately depending on your hardware:
+#
+# CPU only:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+#
+# NVIDIA GPU (CUDA 11.8):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu118
+#
+# Do NOT add torch here — the index URL varies per machine.

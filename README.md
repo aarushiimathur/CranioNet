@@ -183,6 +183,3 @@ Run your pipeline scripts from `src/pipelines/` or open your `.ipynb` workflows 
 7. Bronstein, M. M., et al. (2017). Geometric deep learning: going beyond Euclidean data. *IEEE Signal Processing Magazine*.
 8. Yapuncich, G. S., & Roseman, C. C. (2019). Virtual anthropology and the future of cranial analysis. *Evolutionary Anthropology*.
 
-```
-
-```
